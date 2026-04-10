@@ -1,0 +1,87 @@
+body{
+    background-color: rgb(2, 2, 37);
+}
+
+
+
+.navbar{
+    font-family: Arial,  sans-serif;
+    display: flex;
+    padding: 10px;
+    color: whitesmoke;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: sticky;
+    top: 0%;
+    backdrop-filter: blur(100px);
+   
+}
+.name{
+    color: chocolate;
+    font-weight: bold;
+    font-size: 30px;
+    padding-bottom: 0px;
+}
+.items{
+   
+    padding-left: 30px;
+    flex: auto;
+}
+.containerofdetails{
+    line-height: 20px;
+}
+.title{
+    font-weight: bold;
+    color: blueviolet;
+    font-size: 60px;
+  
+   
+   font-family: Arial, Helvetica, sans-serif;
+}
+.subtitle{
+    font-family: Arial,  sans-serif;
+    color: rgb(129, 9, 9);
+    font-size: 40px;
+   
+}
+p{
+    color: rgb(177, 194, 194);
+    
+}
+.ronaldo{
+   height: 400px;
+   width: 400px;
+   border-radius: 30px;
+}
+.details{
+    display: flex;
+    justify-content: space-around;
+}
+.items:hover{
+    color: red;
+}
+
+span{
+    color: rgb(32, 30, 58);
+    text-decoration: double;
+
+}
+.wrapper{
+    position: relative;
+}
+.sidebar{
+    position: absolute;
+    left: -200px;
+    width: 200px;
+    height: 100vh;
+    transition: left 1s;
+   color: aliceblue;
+   background-color: rebeccapurple;
+top: 0%;
+}
+.wrapper:hover .sidebar{
+left: 0%;
+}
+.jj{
+    color: aliceblue;
+}
